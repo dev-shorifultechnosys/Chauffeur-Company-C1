@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Get a Quote | Emerald Prestige Chauffeurs</title>
+<meta name="description" content="Request a personalized quote for luxury chauffeur services. Executive transfers, airport pickups, city tours, and special events." />
+<meta property="og:title" content="Get a Quote | Emerald Prestige Chauffeurs" />
+<meta property="og:description" content="Request a personalized quote for luxury chauffeur services." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark">E</span><span class="logo-text">Emerald Prestige</span></a>
+    <nav class="nav">
+      <a href="index.html" data-nav>Home</a>
+      <a href="services.html" data-nav>Services</a>
+      <a href="quote.html" data-nav>Get a Quote</a>
+      <a href="contact.html" data-nav>Contact</a>
+    </nav>
+    <a href="quote.html" class="btn btn-primary book-btn btn-pill">Book Now</a>
+    <button class="mobile-toggle" aria-label="Toggle menu">
+      <svg class="icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+      <svg class="icon-close hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="quote.html">Get a Quote</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero hero-min-sm">
+  <div class="hero-bg">
+    <img src="assets/quote-hero.jpg" alt="Luxury chauffeur quote" fetchpriority="high" />
+    <div class="hero-overlay overlay-primary-h"></div>
+    <div class="hero-overlay overlay-primary-v"></div>
+  </div>
+  <div class="hero-content">
+    <div class="container">
+      <div style="max-width:48rem">
+        <div class="hero-eyebrow"><span class="line"></span><span>Personalised Pricing</span></div>
+        <h1>Get a <span class="italic text-accent">Quote</span></h1>
+        <p class="lead" style="color:rgba(255,255,255,.8)">Tell us about your journey and we will prepare a bespoke quote tailored to your exact requirements — typically within two hours.</p>
+      </div>
+    </div>
+  </div>
+  <div class="accent-rule" style="bottom:0"></div>
+</section>
+
+<section class="section" style="position:relative;overflow:hidden">
+  <div class="orb-tr"></div>
+  <div class="orb-bl"></div>
+  <div class="container-md" style="position:relative">
+    <div data-form-wrap class="form-wrap">
+      <div class="form-glow"></div>
+      <div class="form-card" style="padding:2rem">
+        <div data-success class="submitted hidden">
+          <div class="check-circle"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <h1 style="font-size:1.875rem">Quote Request Submitted</h1>
+          <p style="color:var(--muted-foreground);margin-bottom:2rem">Thank you for your request. Our team will review your details and send a personalized quote to your email within 2 hours.</p>
+          <a href="index.html" class="btn btn-primary">Return Home</a>
+        </div>
+        <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:.5rem">
+          <span style="width:.5rem;height:.5rem;border-radius:9999px;background:var(--accent)"></span>
+          <p style="font-size:.75rem;text-transform:uppercase;letter-spacing:.3em;color:var(--accent);font-weight:500">Reservation</p>
+        </div>
+        <h2 style="font-size:2rem;margin-bottom:.75rem">Request Your Quote</h2>
+        <p class="hint" style="margin-bottom:2rem">Fill in the details below and our concierge team will respond with a personalised offer within 2 hours.</p>
+        <form data-form class="form-stack-lg form-stack">
+          <div class="form-grid-2" style="gap:1.5rem">
+            <div class="field"><label>Full Name <span class="req">*</span></label><input name="name" type="text" required placeholder="John Smith" /></div>
+            <div class="field"><label>Email Address <span class="req">*</span></label><input name="email" type="email" required placeholder="john@example.com" /></div>
+          </div>
+          <div class="form-grid-2" style="gap:1.5rem">
+            <div class="field"><label>Phone Number</label><input name="phone" type="tel" placeholder="+1 (555) 123-4567" /></div>
+            <div class="field"><label>Service Type <span class="req">*</span></label>
+              <select name="service_type" required>
+                <option value="">Select a service</option>
+                <option value="executive">Executive Transfer</option>
+                <option value="airport">Airport Transfer</option>
+                <option value="tour">City Tour</option>
+                <option value="event">Special Event</option>
+                <option value="custom">Custom Request</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-grid-2" style="gap:1.5rem">
+            <div class="field"><label>Pick-up Location</label><input name="pickup_location" type="text" placeholder="Hotel, Airport, Address..." /></div>
+            <div class="field"><label>Drop-off Location</label><input name="dropoff_location" type="text" placeholder="Destination address..." /></div>
+          </div>
+          <div class="form-grid-2" style="gap:1.5rem">
+            <div class="field"><label>Pick-up Date</label><input name="pickup_date" type="date" /></div>
+            <div class="field"><label>Number of Passengers</label><input name="passengers" type="number" min="1" max="20" value="1" /></div>
+          </div>
+          <div class="field"><label>Additional Details</label><textarea name="message" rows="4" placeholder="Any special requirements, preferred vehicle type, luggage details, etc."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Request Quote</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-radial"></div>
+  <div class="footer-rule"></div>
+  <div class="container footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><div class="footer-mark">E</div><div><span class="footer-brand-name">Emerald Prestige</span><span class="footer-brand-tag">Chauffeurs</span></div></div>
+        <p class="about">Unparalleled luxury chauffeur services. Professional drivers, premium vehicles, and bespoke travel experiences crafted for discerning clients around the clock.</p>
+        <a href="quote.html" class="btn btn-ghost-accent">Reserve Your Journey →</a>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul class="footer-links">
+          <li><a href="index.html"><span class="swipe"></span>Home</a></li>
+          <li><a href="services.html"><span class="swipe"></span>Services</a></li>
+          <li><a href="quote.html"><span class="swipe"></span>Get a Quote</a></li>
+          <li><a href="contact.html"><span class="swipe"></span>Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reach Us</h4>
+        <ul class="contact-list">
+          <li><span class="ic">✉</span><a href="mailto:info@emeraldprestige.com">info@emeraldprestige.com</a></li>
+          <li><span class="ic">☎</span><a href="tel:+15551234567">+1 (555) 123-4567</a></li>
+          <li><span class="ic">◷</span><span>Available 24/7 for bookings &amp; inquiries</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-year>2026</span> Emerald Prestige Chauffeurs. All rights reserved.</p>
+      <div class="crafted"><span class="l"></span>Crafted with prestige<span class="l"></span></div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
